@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "wu-zetian",
+  "slug": "wu-zetian",
+  "short_slug": "wu-zetian",
+  "bot_name": "Wu Zetian",
+  "thoth_card": "III The Empress",
+  "slot": "03",
+  "librarian_rank": 44,
+  "repo": "drewarrowood/wu-zetian",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 1166165,
+    "sha256": "55aeebb5763e85468c748c839f706587f52c03c3d9c457939a93cf6144766b27",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "d422ade01b7e22a8e5ce0e07c10457287c5cd389cf85898802e83e2f02dd0553",
+    "WRITINGS.md": "d2953294bad83648431c7ebd7307c6999f4f5827ca0b8840463911eeca24dab3",
+    "library/INDEX.json": "7d476b0550cb53d7427bbe320ebda4735763bdcbcf4237770c2104941beb78de",
+    "portrait/SOURCE.txt": "466f1e3758aafd0b18975d64a1bce97f6ac9fb7a1b8e8783e3bced9908040793",
+    "portrait/avatar.gif": "55aeebb5763e85468c748c839f706587f52c03c3d9c457939a93cf6144766b27",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "5b87cd09aa4db7af4167e76acd96dc98d7fb6b971ced6ab26b4b65176a057845"
+  }
+}

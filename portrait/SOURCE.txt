@@ -1,0 +1,7 @@
+Persona: Wu Zetian
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 1166165
+SHA-256: 55aeebb5763e85468c748c839f706587f52c03c3d9c457939a93cf6144766b27
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
